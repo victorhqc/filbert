@@ -84,6 +84,13 @@ let package = Package(
             swiftSettings: strictSourceSettings
         ),
         .target(
+            name: "AntigravityProvider",
+            dependencies: ["Core"],
+            path: "Sources/Providers/Antigravity",
+            resources: [.process("Resources")],
+            swiftSettings: strictSourceSettings
+        ),
+        .target(
             name: "KimiAPIProvider",
             dependencies: ["Core"],
             path: "Sources/Providers/KimiAPI",
@@ -117,6 +124,7 @@ let package = Package(
                 "OpenCodeGoProvider",
                 "CursorProvider",
                 "GeminiCLIProvider",
+                "AntigravityProvider",
                 "KimiAPIProvider",
                 "KimiCodeProvider",
                 "ZAIAPIProvider",
@@ -167,6 +175,11 @@ let package = Package(
             name: "GeminiCLIProviderTests",
             dependencies: ["GeminiCLIProvider"],
             path: "Tests/GeminiCLIProviderTests",
+            resources: [.process("Fixtures")]
+        ),
+        .testTarget(
+            name: "AntigravityProviderTests",
+            dependencies: ["AntigravityProvider"],
             resources: [.process("Fixtures")]
         ),
         .testTarget(

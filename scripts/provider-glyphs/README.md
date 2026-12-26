@@ -16,6 +16,7 @@ declared outputs.
 
 ## Sources
 
+- `antigravity.svg` is an original arch and floating dot glyph.
 - `claude-code.svg` is the Claude glyph from Simple Icons 16.21.0. Simple Icons
   is distributed under CC0 1.0, but its trademark disclaimer still applies.
   Source: <https://github.com/simple-icons/simple-icons>

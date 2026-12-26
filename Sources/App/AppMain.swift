@@ -1,3 +1,4 @@
+import AntigravityProvider
 import ClaudeCodeProvider
 import Core
 import CursorProvider
@@ -42,6 +43,7 @@ struct AppMain: App {
         registry.register(OpenCodeGoProvider())
         registry.register(CursorProvider())
         registry.register(GeminiCLIProvider())
+        registry.register(AntigravityProvider())
         registry.register(KimiAPIProvider())
         registry.register(KimiCodeProvider())
         registry.register(ZAIAPIProvider())

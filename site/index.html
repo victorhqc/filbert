@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Filbert — AI usage in your Mac menu bar</title>
-  <meta name="description" content="Filbert shows how much of your AI usage is left before you hit a limit. A free, native macOS menu-bar app for Claude Code, Codex, Cursor, Gemini CLI, z.ai, DeepSeek, Kimi, and OpenCode Go.">
+  <meta name="description" content="Track AI usage in your Mac menu bar with Filbert, a free app for Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity, z.ai, DeepSeek, Kimi, and OpenCode Go.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fbf7f1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Filbert">
   <meta property="og:title" content="Filbert — AI usage in your Mac menu bar">
-  <meta property="og:description" content="Filbert shows how much of your AI usage is left before you hit a limit.">
+  <meta property="og:description" content="See how much usage you have left and when limits reset for Claude Code, Codex, Google Antigravity, and more, right in your Mac menu bar.">
   <meta property="og:url" content="https://victorhqc.github.io/filbert/">
   <meta property="og:image" content="https://victorhqc.github.io/filbert/images/social-card.jpg">
   <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Filbert, a watercolor octopus, surrounded by AI provider logos">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Filbert — AI usage in your Mac menu bar">
-  <meta name="twitter:description" content="Filbert shows how much of your AI usage is left before you hit a limit.">
+  <meta name="twitter:description" content="See how much usage you have left and when limits reset for Claude Code, Codex, Google Antigravity, and more, right in your Mac menu bar.">
   <meta name="twitter:image" content="https://victorhqc.github.io/filbert/images/social-card.jpg">
 </head>
 <body>
@@ -128,12 +128,13 @@
     <section id="providers" class="section">
       <div class="container">
         <h2>Works with the tools you use</h2>
-        <p class="section-lead">Add only the providers you use. Filbert reads an API key or the sign-in of a tool you already have.</p>
+        <p class="section-lead">Add only the providers you use. Connect with an API key or a tool you’re already signed in to.</p>
         <ul class="providers">
           <li><img src="images/providers/claudecode.png" alt="" width="24" height="24"><span><strong>Claude Code</strong> Plan usage</span></li>
           <li><img src="images/providers/openaicodex.png" alt="" width="24" height="24"><span><strong>OpenAI Codex</strong> Subscription usage</span></li>
           <li><img src="images/providers/cursor.png" alt="" width="24" height="24"><span><strong>Cursor</strong> Subscription and on-demand spend</span></li>
           <li><img src="images/providers/geminicli.png" alt="" width="24" height="24"><span><strong>Gemini CLI</strong> Model quotas</span></li>
+          <li><img src="images/providers/antigravity.png" alt="" width="24" height="24"><span><strong>Google Antigravity</strong> Quotas and resets by model group</span></li>
           <li><img src="images/providers/zai.png" alt="" width="24" height="24"><span><strong>z.ai</strong> GLM Coding Plan &amp; Pay-as-you-go balance</span></li>
           <li><img src="images/providers/deepseek.png" alt="" width="24" height="24"><span><strong>DeepSeek</strong> Prepaid balance</span></li>
           <li><img src="images/providers/kimiapi.png" alt="" width="24" height="24"><span><strong>Kimi</strong> Prepaid balance &amp; Membership usage</span></li>
@@ -152,7 +153,7 @@
           <h2>Private by design</h2>
           <ul class="checklist">
             <li><strong>Your keys stay on your Mac.</strong> Filbert keeps them in the macOS Keychain.</li>
-            <li><strong>No middleman.</strong> Filbert calls each provider directly over HTTPS. There is no Filbert server.</li>
+            <li><strong>No middleman.</strong> Filbert checks usage through provider APIs over HTTPS or local tools like Antigravity CLI. There is no Filbert server.</li>
             <li><strong>No tracking.</strong> No telemetry, no analytics, no remote logging. This page has none either.</li>
             <li><strong>Native and light.</strong> Built in Swift. No Electron, no Dock icon.</li>
           </ul>

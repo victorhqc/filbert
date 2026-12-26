@@ -58,6 +58,7 @@ provider.
 | Claude Code      | Plan usage                                                 | [Claude Code CLI](#claude-code)        |
 | OpenAI Codex     | Subscription usage                                         | [Codex CLI](#openai-codex)             |
 | Gemini CLI       | Model quotas and reset times                               | [Gemini CLI Google login](#gemini-cli) |
+| Google Antigravity | Model group quotas and reset times                       | [Antigravity CLI](#google-antigravity) |
 | Cursor           | Subscription and on-demand spend                           | [Cursor sign-in](#cursor)              |
 
 The OpenCode Go API reports usage percentages and reset times only, with no
@@ -119,6 +120,26 @@ Run `codex` from a project directory. On first launch, choose **Sign in with
 ChatGPT**. Filbert does not read, store, or manage your Codex credentials.
 For other install methods and troubleshooting, see the
 [official Codex CLI docs](https://developers.openai.com/codex/cli/).
+
+### Google Antigravity
+
+1. [Install Antigravity CLI](https://antigravity.google/docs/install/?tab=cli).
+   Use version 1.5.28 or newer. Earlier versions may show missing counts as zero.
+2. Run `agy` in Terminal and sign in with Google. The IDE alone isn't enough,
+   and `agy usage` doesn't support Gemini API keys.
+3. Run `agy usage --json` to check access, then enable **Google Antigravity**
+   in Filbert. If the command isn't recognized, run `agy update`.
+
+Filbert runs that same [usage command](https://antigravity.google/docs/cli/commands/usage/)
+without sending a prompt or reading your credentials. It tracks the CLI account,
+which may differ from the one in your IDE.
+
+Models in a group share five-hour and weekly limits. Filbert shows the limit
+closest to exhaustion first, along with any remaining counts and reset times
+the CLI reports. Some managed accounts don't report individual limits.
+
+Automatic checks run at most once every five minutes. If Antigravity rate
+limits a check, Filbert waits longer before trying again, up to one hour.
 
 ### Gemini CLI
 

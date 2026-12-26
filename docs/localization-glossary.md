@@ -28,7 +28,7 @@ Record new terms here with the source. **⚠︎** marks a term that no source ha
 | Ellipsis in menu items | "Einstellungen …" (space) | "…" | "…" | "…" | "…" | "…" | "…" | "⋯" (U+22EF, as macOS) | "…" |
 
 - Sentence case everywhere. German nouns keep their capital letter.
-- Product names stay in English: Filbert, Claude Code, Codex, Cursor, Gemini CLI, DeepSeek, OpenCode Go, Z.ai, Sparkle.
+- Product names stay in English: Filbert, Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity, Antigravity CLI, DeepSeek, OpenCode Go, Z.ai, Sparkle.
 - The " · " separator stays as is in every language.
 - Simplified Chinese uses full-width punctuation (，。：！？（）) and puts a half-width space between Chinese and Latin letters or digits: "API 密钥", "5 分钟". The space goes only next to Latin letters or digits, never between two Chinese characters. A placeholder whose text starts with a digit gets a space before it. A placeholder whose text ends in a Chinese unit gets no space after it: "请在 %@后重试" → "请在 5分钟后重试", "每隔 %@检查一次" → "每隔 5 分钟检查一次", "%@后重置" → "2小时后重置". Foundation's durations and relative dates have no inner space ("5分钟", "1天2小时", "2小时后"); catalog durations do ("5 分钟"). Both are correct.
 - Simplified Chinese puts a feature name in “…” when it appears inside a sentence: "无法启用“登录时打开”".

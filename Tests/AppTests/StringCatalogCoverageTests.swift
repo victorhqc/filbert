@@ -8,6 +8,7 @@ final class StringCatalogCoverageTests: XCTestCase {
     private let modules = [
         "Sources/Core",
         "Sources/App",
+        "Sources/Providers/Antigravity",
         "Sources/Providers/ClaudeCode",
         "Sources/Providers/Cursor",
         "Sources/Providers/DeepSeek",
