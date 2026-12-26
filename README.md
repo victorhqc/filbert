@@ -65,6 +65,7 @@ website.
 | OpenAI Codex     | Subscription usage               | Codex CLI               |
 | Cursor           | Subscription and on-demand spend | Cursor sign-in          |
 | Gemini CLI       | Model quotas and reset times     | Gemini CLI Google login |
+| Google Antigravity | Quotas and resets by model group | [Antigravity CLI sign-in](SETUP.md#google-antigravity) |
 | z.ai Coding Plan | GLM Coding Plan quota            | API key                 |
 | z.ai API         | Pay-as-you-go balance            | API key                 |
 | DeepSeek         | Prepaid balance                  | API key                 |
@@ -79,8 +80,8 @@ Providers that read a local CLI or sign-in need a short setup. See
 
 - API keys live in the **macOS Keychain**. They are never written to disk in
   plaintext and never logged.
-- Filbert calls each provider's API directly over HTTPS. There is no Filbert
-  server.
+- Filbert checks usage through provider APIs over HTTPS or local tools such
+  as Antigravity CLI. There is no Filbert server.
 - **No telemetry, no analytics, no remote logging.**
 
 Read [Why macOS asks for your password](SETUP.md#why-macos-asks-for-your-password)
@@ -99,10 +100,10 @@ for what the Keychain prompt means.
 
 ## Status
 
-**Early development.** The Core protocol, the Keychain wrapper, and the z.ai
-Coding Plan, z.ai API, Claude, Gemini CLI, DeepSeek, Kimi API, Kimi Code,
-OpenAI Codex, Cursor, and OpenCode Go providers are in place. The app builds and runs as a menu-bar item. More
-providers and widgets come next.
+**Early development.** Filbert runs in the macOS menu bar and supports
+Claude Code, OpenAI Codex, Cursor, Gemini CLI, Google Antigravity, z.ai Coding
+Plan, z.ai API, DeepSeek, Kimi API, Kimi Code, and OpenCode Go. More providers
+and widgets come next.
 
 ## License
 

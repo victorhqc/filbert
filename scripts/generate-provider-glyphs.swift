@@ -38,6 +38,10 @@ private let glyphs = [
         outputDirectory: "Sources/Providers/GeminiCLI/Resources"
     ),
     Glyph(
+        source: "scripts/provider-glyphs/antigravity.svg",
+        outputDirectory: "Sources/Providers/Antigravity/Resources"
+    ),
+    Glyph(
         source: "scripts/provider-glyphs/kimi.svg",
         outputDirectory: "Sources/Providers/KimiAPI/Resources"
     ),
