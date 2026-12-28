@@ -991,6 +991,261 @@
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "用量超前目前進度" } }
       }
     },
+    "Day %@ of %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Tag %1$@ von %2$@" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Day %1$@ of %2$@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Día %1$@ de %2$@" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Día %1$@ de %2$@" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%2$@日間のうち%1$@日目" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Dia %1$@ de %2$@" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Dia %1$@ de %2$@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "День %1$@ из %2$@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "第 %1$@ 天，共 %2$@ 天" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "第%1$@天，共%2$@天" } }
+      }
+    },
+    "Ends in %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Noch %@ bis Tagesende" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Ends in %@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Fin del día en %@" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Fin del día en %@" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この日の終了まであと%@" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Fim do dia em %@" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Fim do dia em %@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "До конца дня: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%@后结束" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "%@後結束" } }
+      }
+    },
+    "Less than a minute left" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Noch weniger als eine Minute" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Less than a minute left" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Queda menos de un minuto" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Queda menos de un minuto" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "残り1分未満" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Falta menos de um minuto" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Falta menos de um minuto" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Осталось меньше минуты" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "剩余不到一分钟" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "剩餘不到一分鐘" } }
+      }
+    },
+    "Show allowance details" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Kontingentdetails anzeigen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Show allowance details" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar detalles del cupo" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar detalles de la cuota" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "利用枠の詳細を表示" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar detalhes da cota" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar detalhes da quota" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Показать сведения о квоте" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "显示配额详情" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "顯示配額詳細資料" } }
+      }
+    },
+    "Used so far" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Bisher verbraucht" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Used so far" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Uso hasta ahora" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Uso hasta ahora" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在の使用量" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Uso até agora" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Utilização até agora" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Использовано к этому моменту" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "当前已用" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "目前用量" } }
+      }
+    },
+    "Even pace now" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Gleichmäßiger Verbrauch bis jetzt" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Even pace now" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Uso a ritmo uniforme hasta ahora" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Uso a ritmo uniforme hasta ahora" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "均等に使った場合の現在の使用量" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Uso a ritmo constante até agora" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Utilização a ritmo constante até agora" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Равномерный расход к этому моменту" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "按匀速计算的当前用量" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "按均勻速度計算的目前用量" } }
+      }
+    },
+    "Day-end target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Ziel bis Tagesende" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Day-end target" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Objetivo al final del día" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Objetivo al final del día" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この日の終了時点の目安" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Meta até o fim do dia" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Objetivo até ao fim do dia" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Цель к концу дня" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "当日结束时的目标" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "當日結束時的目標" } }
+      }
+    },
+    "Even pace now: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Bei gleichmäßigem Verbrauch bis jetzt: %@" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Even pace now: %@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Uso previsto ahora a ritmo uniforme: %@" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Uso previsto ahora a ritmo uniforme: %@" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "均等に使った場合の現在の使用量: %@" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Uso até agora a um ritmo constante: %@" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Utilização até agora a um ritmo constante: %@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "При равномерном расходе к этому моменту: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "按匀速使用，目前应为：%@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "按均勻速度使用，目前應為：%@" } }
+      }
+    },
+    "Target by day’s end: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Ziel bis Tagesende: %@" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Target by day’s end: %@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Objetivo al final del día: %@" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Objetivo al final del día: %@" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この日の終了時点の目安: %@" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Meta até o fim do dia: %@" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Objetivo até ao fim do dia: %@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Цель к концу дня: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "当日结束时的目标：%@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "當日結束時的目標：%@" } }
+      }
+    },
+    "Remaining to target: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Noch %@ bis zum Ziel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Remaining to target: %@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Margen hasta el objetivo: %@" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Margen hasta el objetivo: %@" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "目安まであと%@" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Margem até a meta: %@" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Margem até ao objetivo: %@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "До цели: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "距目标还差：%@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "距目標還差：%@" } }
+      }
+    },
+    "Over target by %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "%@ über dem Ziel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Over target by %@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "%@ por encima del objetivo" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "%@ por encima del objetivo" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "目安を%@上回っています" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "%@ acima da meta" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "%@ acima do objetivo" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Сверх цели: %@" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "超出目标：%@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "超出目標：%@" } }
+      }
+    },
+    "At target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Genau am Ziel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "At target" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Justo en el objetivo" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Justo en el objetivo" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "目安どおり" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Exatamente na meta" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "No valor do objetivo" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "На уровне цели" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正好达到目标" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "正好達到目標" } }
+      }
+    },
+    "More to reach this day’s target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Noch bis zum Tagesziel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "More to reach this day’s target" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Margen hasta el objetivo de este día" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Margen hasta el objetivo de este día" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この日の目安までの残り" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Margem até a meta deste dia" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Margem até ao objetivo deste dia" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Остаток до цели на этот день" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "距离当天目标的差额" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "距離當天目標的差額" } }
+      }
+    },
+    "%@ over this day’s target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "%@ über dem Tagesziel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%@ over this day’s target" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "%@ por encima del objetivo de este día" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "%@ por encima del objetivo de este día" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この日の目安を%@超過" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "%@ acima da meta deste dia" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "%@ acima do objetivo deste dia" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "%@ сверх цели на этот день" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "超出当天目标 %@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "超出當天目標%@" } }
+      }
+    },
+    "Days are counted in 24-hour blocks from the start of your allowance period." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Die Tage zählen ab Beginn deines Kontingentzeitraums in Blöcken von 24 Stunden." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Days are counted in 24-hour blocks from the start of your allowance period." } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Los días se cuentan en bloques de 24 horas desde el inicio del periodo del cupo." } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Los días se cuentan en bloques de 24 horas desde el inicio del período de la cuota." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "利用枠の期間が始まってから24時間ごとに1日と数えます。" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Os dias são contados em blocos de 24 horas a partir do início do período da cota." } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Os dias são contados em blocos de 24 horas a partir do início do período da quota." } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Дни отсчитываются по 24 часа с начала периода действия квоты." } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "从配额周期开始算起，每 24 小时为一天。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "從配額週期開始計算，每24小時算一天。" } }
+      }
+    },
+    "About %@ per day" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Etwa %@ pro Tag" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "About %@ per day" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Aproximadamente %@ al día" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Aproximadamente %@ al día" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "1日あたり約%@" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Cerca de %@ por dia" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Cerca de %@ por dia" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Примерно %@ в день" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "每天约 %@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "每天約%@" } }
+      }
+    },
+    "%@ left to spread over %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de-DE" : { "stringUnit" : { "state" : "translated", "value" : "Noch %1$@ für %2$@" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ left to spread over %2$@" } },
+        "es-ES" : { "stringUnit" : { "state" : "translated", "value" : "Queda un %1$@ para repartir en %2$@" } },
+        "es-MX" : { "stringUnit" : { "state" : "translated", "value" : "Queda un %1$@ para repartir en %2$@" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "残り%2$@で使える量: %1$@" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ para distribuir ao longo de %2$@" } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ para distribuir ao longo de %2$@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Остаток %1$@ на оставшееся время (%2$@)" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "剩余 %1$@ 可分配到接下来的 %2$@" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "剩餘%1$@可分配至接下來的%2$@" } }
+      }
+    },
     "Show a classic Happy / Sad Mac face instead of the ring in the menu bar" : {
       "extractionState" : "manual",
       "localizations" : {

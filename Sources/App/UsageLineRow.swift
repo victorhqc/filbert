@@ -95,19 +95,28 @@ private struct PacedUsageLineRow: View {
         let text = PacedUsageLineText(pace: pace, forecast: forecast)
         return VStack(alignment: .leading, spacing: 4) {
             HStack {
-                Text(line.label.resolved)
-                    .font(.subheadline)
-                    .fontWeight(.medium)
+                HStack(spacing: 4) {
+                    Text(line.label.resolved)
+                        .font(.subheadline)
+                        .fontWeight(.medium)
+                        .accessibilityElement(children: .ignore)
+                        .accessibilityLabel(line.label.resolved)
+                        .accessibilityValue(text.accessibilityValue)
+
+                    AllowanceDetailsButton(details: text.details, usedColor: color)
+                }
                 Spacer()
                 Text(text.used)
                     .font(.subheadline.monospacedDigit())
                     .foregroundColor(color)
+                    .accessibilityHidden(true)
             }
 
             BudgetPaceBar(pace: pace, color: color)
 
             if let forecast {
                 ForecastRowLine(line: forecast)
+                    .accessibilityHidden(true)
             }
 
             HStack(spacing: 8) {
@@ -116,17 +125,15 @@ private struct PacedUsageLineRow: View {
                 Spacer(minLength: 4)
                 Text(text.allowance)
                     .multilineTextAlignment(.trailing)
-                    .help(text.allowance)
             }
             .font(.caption.monospacedDigit())
             .foregroundColor(.secondary)
+            .accessibilityHidden(true)
 
             UsageDetailsRows(details: line.details)
+                .accessibilityHidden(true)
         }
         .padding(.vertical, 2)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(line.label.resolved)
-        .accessibilityValue(text.accessibilityValue)
     }
 }
 

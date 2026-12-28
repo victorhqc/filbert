@@ -24,6 +24,14 @@ struct BudgetPace: Equatable {
         }
     }
 
+    struct AllowanceDay {
+        let number: Int
+        let total: Int
+        let timeUntilEnd: TimeInterval
+        let targetPercentage: Double
+        let gapPercentage: Double
+    }
+
     private static let day: TimeInterval = 24 * 60 * 60
 
     static func configuration(for windowDuration: TimeInterval) -> Configuration? {
@@ -46,6 +54,22 @@ struct BudgetPace: Equatable {
     let allowance: Allowance
     let warningBoundary: Double
     let tier: QuotaStatusResolver.Tier
+
+    var allowanceDay: AllowanceDay {
+        let duration = configuration.windowDuration
+        let elapsed = duration - remainingTime
+        let totalDays = Int((duration / Self.day).rounded(.up))
+        let dayNumber = min(Int(elapsed / Self.day) + 1, totalDays)
+        let dayEnd = min(Double(dayNumber) * Self.day, duration)
+        let target = 100 * dayEnd / duration
+        return AllowanceDay(
+            number: dayNumber,
+            total: totalDays,
+            timeUntilEnd: remainingTime - (duration - dayEnd),
+            targetPercentage: target,
+            gapPercentage: target - usedPercentage
+        )
+    }
 
     init?(line: UsageLine, now: Date) {
         guard let reportedPercentage = QuotaStatusResolver.percentage(for: line),
