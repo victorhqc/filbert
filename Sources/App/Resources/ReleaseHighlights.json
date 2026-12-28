@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.30.0",
+    "items": [
+      {
+        "kind": "feature",
+        "text": {
+          "en": "Click the info button next to weekly or monthly usage to see today's target and how much you can use per day until the limit resets.",
+          "de-DE": "Ein Klick auf die Infotaste neben der Wochen- oder Monatsnutzung zeigt dir das Tagesziel und wie viel du bis zum Zurücksetzen des Limits pro Tag nutzen kannst.",
+          "es-MX": "Haz clic en el botón de información junto al uso semanal o mensual para ver el objetivo del día y cuánto puedes usar por día hasta que se restablezca el límite.",
+          "es-ES": "Pulsa el botón de información junto al uso semanal o mensual para ver el objetivo del día y cuánto puedes usar al día hasta que se restablezca el límite.",
+          "pt-BR": "Clique no botão de informações ao lado do uso semanal ou mensal para ver a meta do dia e quanto dá para usar por dia até o limite ser redefinido.",
+          "pt-PT": "Clique no botão de informações junto à utilização semanal ou mensal para ver o objetivo do dia e quanto pode utilizar por dia até à reposição do limite.",
+          "ru": "Нажмите значок информации рядом с недельным или месячным использованием, чтобы узнать цель на сегодня и сколько можно использовать в день до сброса лимита.",
+          "zh-Hans": "点击每周或每月用量旁的信息按钮，即可查看当天的目标，以及在用量上限重置前每天可以用多少。",
+          "zh-Hant": "按一下每週或每月用量旁的資訊按鈕，即可查看當天的目標，以及在用量上限重設前每天可以用多少。",
+          "ja": "週間または月間の使用量の横にある情報ボタンをクリックすると、その日の目安と、上限がリセットされるまで1日あたりどれくらい使えるかを確認できます。"
+        }
+      }
+    ]
+  },
+  {
     "version": "0.29.0",
     "items": [
       {
