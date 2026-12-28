@@ -5,6 +5,7 @@ struct PacedUsageLineText: Equatable {
     let used: String
     let remainingTime: String
     let allowance: String
+    let details: AllowanceDetailsPresentation
     /// Read after the line label, in order.
     let accessibilitySentences: [String]
 
@@ -20,19 +21,24 @@ struct PacedUsageLineText: Equatable {
             leftFormat,
             CoarseDurationFormatting.string(from: pace.remainingTime)
         )
-        let spokenRemainingTime = String.localizedStringWithFormat(
-            leftFormat,
-            CoarseDurationFormatting.string(from: pace.remainingTime, unitsStyle: .full)
-        )
+        let spokenRemainingTime = if pace.remainingTime < 60 {
+            CoarseDurationFormatting.lessThanAMinuteLeft
+        } else {
+            String.localizedStringWithFormat(
+                leftFormat,
+                CoarseDurationFormatting.string(from: pace.remainingTime, unitsStyle: .full)
+            )
+        }
         allowance = Self.allowanceText(pace.allowance)
+        details = AllowanceDetailsPresentation(pace: pace)
         let paceStatus = switch pace.tier {
         case .good:
             String(displayLocalized: "Within current allowance", bundle: .module)
         case .warn, .critical:
             String(displayLocalized: "Over current allowance", bundle: .module)
         }
-        accessibilitySentences = [used, spokenRemainingTime, paceStatus, allowance, forecast?.accessibilityLabel]
-            .compactMap(\.self)
+        accessibilitySentences = [used, spokenRemainingTime, paceStatus] + details.rowAccessibilitySentences
+            + [allowance, forecast?.accessibilityLabel].compactMap(\.self)
     }
 
     var accessibilityValue: String {
@@ -47,10 +53,16 @@ struct PacedUsageLineText: Equatable {
                 percentage.formatted(.number.precision(.fractionLength(1)).locale(DisplayLanguage.locale))
             )
         case let .untilReset(percentage):
-            String.localizedStringWithFormat(
-                String(displayLocalized: "%@%% available until reset", bundle: .module),
-                percentage.formatted(.number.precision(.fractionLength(0)).locale(DisplayLanguage.locale))
-            )
+            AllowanceFormatting.untilReset(percentage, fractionLength: 0)
         }
+    }
+}
+
+enum AllowanceFormatting {
+    static func untilReset(_ percentage: Double, fractionLength: Int) -> String {
+        String.localizedStringWithFormat(
+            String(displayLocalized: "%@%% available until reset", bundle: .module),
+            percentage.formatted(.number.precision(.fractionLength(fractionLength)).locale(DisplayLanguage.locale))
+        )
     }
 }

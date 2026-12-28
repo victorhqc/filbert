@@ -30,6 +30,7 @@ struct QuotaHeadlineAndRows: View {
             ForEach(lines, id: \.label.resolved) { line in
                 UsageLineRow(line: line, forecast: hasForecasts ? forecastLineSource(for: line) : nil)
             }
+            .id(providerId)
         }
     }
 
